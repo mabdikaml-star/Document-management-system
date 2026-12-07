@@ -1,0 +1,22 @@
+# macOS / Windows clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+
+# Dependencies — only needed to run the tests locally, never commit them
+node_modules/
+package.json
+package-lock.json
+
+# Optional local test runner (see README: "Do I upload test.js?")
+test.js
+test-standalone.js
+build-standalone.py
+
+# Archives and temporary files
+*.zip
+*.log
